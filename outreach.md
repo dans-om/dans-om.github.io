@@ -22,8 +22,15 @@ title: Outreach & Community Engagement
         <h3 style="margin-top: 40px;">Wellness Sessions & Workshops</h3>
         <p>We regularly organize and participate in wellness sessions, meditation workshops, and community events to promote mindfulness and contemplative practices.</p>
 
-        <div class="research-areas" style="margin-top: 30px;">
+        <div class="research-areas" 
+            style="margin-top: 30px;">
             <div class="research-card">
+                <h4>🧘 CPAL 2026 - Wellness Session</h4>
+                <p> Wellness session led by Devin O'Rourke at the Conference on Parsimony and Learning (CPAL) 2026.</p>
+                <a href="https://cpal.cc/2026/wellness/" target="_blank" class="btn" style="margin-top: 10px; display: inline-block;">View Event</a>
+            </div>
+
+                <div class="research-card">
                 <h4>🧘 DISC 2025 - Yoga & Wellness Session</h4>
                 <p>Wellness session led by Everybody Wellness, Lansing at the 10th Anniversary DISC Conference.</p>
                 <a href="https://sites.google.com/msu.edu/cmse10thanniversary5thdisc2025/home" target="_blank" class="btn" style="margin-top: 10px; display: inline-block;">View Event</a>

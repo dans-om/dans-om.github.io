@@ -1,7 +1,15 @@
+- date: "December 2026"
+  title: "Paper accepted at Asilomar 2026"
+  description: 'Our paper, "Meditation Induced Modulation of Functional Connectivity," has been accepted at the 2026 Asilomar Conference on Signals, Systems, and Computers.'
+- date: "October 2026"
+  title: "Dr. Ravishankar gave 2 talks in the Machine Learning Seminar Series at Georgia Tech"
+  description: "Talk 1 Title: Story of 3 D’s: Deep Image Prior, Diffusion Models, and Deep Linear Networks. Talk 2 Title: Advancing Data-driven Science of Meditation for Improved Mental Health.  "
+- date: "September 2026"
+  title: "L-FAME paper accepted at NeurIPS 2026"
+  description: 'Our paper titled "L-FAME: Longitudinal Focused Attention Meditation EEG Dataset and Benchmark", has been accepted at NeurIPS 2026.'
 - date: "August 2026"
   title: "Dr. Ravishankar Gives Talk at NTU Singapore"
   description: 'Dr. Ravishankar gave a talk titled "Advancing Data-driven and Machine Learning Approaches for Imaging and Mental Health" at NTU, Singapore.'
-
 - date: "August 2026"
   title: "3 abstracts from our DANSOM lab team have been accepted for presentation at Neuroscience 2026 in Washington, D.C!"
   description: |

@@ -147,8 +147,7 @@ title: Home
 <section id="publications">
         <h2>Selected Publications</h2>
         <ul class="publications">
-            {% assign sorted_pubs = site.data.publications | sort: 'year' | reverse %}
-            {% for pub in sorted_pubs %}
+            {% for pub in site.data.publications %}
             <li>
                 <strong>{{ pub.authors }}.</strong> "{{ pub.title }}," <em>{{ pub.venue }}</em>
                 {% if pub.pdf %}

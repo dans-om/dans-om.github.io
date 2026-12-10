@@ -177,17 +177,17 @@ title: Home
         </div>
 
         <div class="opportunity-box">
-            <h3>Summer Research Internships</h3>
-            <p><strong>Undergraduate and Master's students</strong> are invited to apply for summer research internships.</p>
+            <h3>Research Internships</h3>
+            <p><strong>Undergraduate and Master's students</strong> are invited to apply for research internships.</p>
             <ul style="margin: 15px 0 15px 30px;">
                 <li>Gain hands-on experience with EEG data collection and analysis</li>
                 <li>Learn advanced signal processing and machine learning techniques</li>
                 <li>Contribute to ongoing meditation neuroscience studies</li>
                 <li>Co-author research publications and conference presentations</li>
             </ul>
-            <p><strong>Duration:</strong> 8-12 weeks | Remote or In-person<br>
+            <p><strong>Duration:</strong> 8-12 weeks<br>
             <strong>Eligibility:</strong> Current undergraduate or Master's students in relevant fields</p>
-            <a href="mailto:{{ site.email }}" class="btn btn-secondary">Apply for Summer Internship</a>
+            <a href="mailto:{{ site.email }}" class="btn btn-secondary">Apply for Internship</a>
         </div>
     </div>
 
